@@ -20,9 +20,10 @@ Here are some ideas to get you started:
 
 ### 💻 IT Service Analyst | IT Support Eng. | Software Developer | DevOps Eng.
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=IT+Professional+%7C+Software+Developer;Microsoft+365+%7C+CRM+%7C+DevOps;Cloud+Computing+%7C+Automation;Always+Learning+%7C+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=700\&lines=IT+Professional+%7C+Software+Developer;Microsoft+365+%7C+CRM+%7C+DevOps;Cloud+Computing+%7C+Automation;Always+Learning+%7C+Always+Building)" alt="Typing SVG" />
-\</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=IT+Professional+%7C+Software+Developer;Microsoft+365+%7C+CRM+%7C+DevOps;Cloud+Computing+%7C+Automation;Always+Learning+%7C+Always+Building" alt="Typing SVG" />
+</p>
 
 ---
 
